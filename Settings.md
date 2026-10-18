@@ -19,6 +19,14 @@ Not every subpage or edit control is available to every rank. The Companion tab 
 
 ![General settings and Settings subpage bar](images/installation-version.png)
 
+## Guild shortcut
+
+In **General > Guild Data**, enable **Use Guild Paragon for the guild shortcut**
+and click **Reload UI**. Calls to `ToggleGuildFrame()` will then toggle Guild
+Paragon outside combat. This is off by default. To restore the Blizzard guild
+window, uncheck the option and reload again. The separate Guild Paragon
+keybinding remains available regardless of this setting.
+
 ## Useful initial preferences
 
 - **Show minimap button:** toggle it here or with `/gp minimap`. The Addon Compartment entry remains available.

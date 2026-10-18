@@ -27,7 +27,7 @@ Filtering the display does not erase history.
 
 Removal controls require officer access.
 
-- **Remove** beside a row requests removal of that entry.
+- Right-click a row and choose **Remove Event Line** to request removal of that entry. The same menu has **Show in Roster** for entries about a member.
 - **Clear Visible** requests removal of all entries matching the current search and filters, including matching entries beyond the screen.
 - **Clear Lines** uses **From/To** line numbers in the filtered results. **Confirm Clear** opens its confirmation.
 
