@@ -7,7 +7,7 @@ Once setup is complete, keep the three stages in order: **fetch**, **load**, the
 1. In the desktop companion, press **Sync Now** once.
 2. Wait for its completion line and check written/skipped counts.
 3. In WoW, use `/reload` to load the finished snapshot.
-4. As Guild Master, open **Settings > Companion** and check the data time.
+4. As Guild Master (or an allowed officer), open **Settings > Companion** and check the data time.
 5. Review **Preview** and use **Apply Companion Notes**, unless startup auto-apply has already completed the intended changes.
 
 Do not reload in the middle of a file write. The roster file is produced at the end of a successful run.
@@ -57,7 +57,7 @@ Windows Settings → Apps → Startup controls whether Guild Paragon Companion l
 
 ## In-game auto-apply
 
-**Auto-apply Companion notes after login or reload** is a separate saved guild option. It requires the Guild Master, matching loaded local data and a saved enabled configuration.
+**Auto-apply Companion notes after login or reload** is a separate saved guild option. It requires the Guild Master or an allowed officer, matching loaded local data and a saved enabled configuration. With officer access on, it runs on whichever permitted player logs in with matching data.
 
 The addon schedules **one startup cycle**, initially after about 12 seconds. Within that cycle, it can retry while **Guild Sync is still finishing**, subject to its retry limit and startup window. It does not continually retry every blocking condition. Combat/protected content, mismatched data or the startup window expiring can prevent application. It does not watch generated files continuously.
 

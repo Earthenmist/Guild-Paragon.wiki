@@ -30,7 +30,7 @@ Guild Paragon has loaded 430 Companion members. This saved setup uses Custom Not
 
 ## Who needs it?
 
-The Guild Master who will apply the notes needs matching local data. Officers do not all need to install the companion: after setup, they can view the guild's configured Companion page read-only. Ordinary members do not need the desktop app or API credentials.
+Whoever will apply the notes, the Guild Master or an officer the Guild Master allows, needs matching local data. Officers do not all need to install the companion: after setup, they can view the guild's configured Companion page read-only. Ordinary members do not need the desktop app or API credentials.
 
 The addon works normally without the companion. The companion is Windows-only; this does not make the ordinary addon Windows-only.
 

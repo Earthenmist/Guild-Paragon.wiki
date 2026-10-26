@@ -1,6 +1,6 @@
 # Companion: In-Game Setup and Notes
 
-Complete [desktop setup](Companion-Setup) first. This page explains changes to actual Guild Paragon custom notes. It is best done by the Guild Master, who is required for preparation and application.
+Complete [desktop setup](Companion-Setup) first. This page explains changes to actual Guild Paragon custom notes. It is best done by the Guild Master. Preparation and application need the Guild Master, or an officer the Guild Master has allowed to manage Companion.
 
 ## Exact access rules
 
@@ -8,13 +8,19 @@ Complete [desktop setup](Companion-Setup) first. This page explains changes to a
 | --- | --- |
 | Start/save initial setup | An officer with matching loaded local data |
 | View after setup | Officers, including officers without local companion files |
-| Change saved settings or disable integration | Guild Master |
-| Prepare existing notes | Guild Master with matching local data |
-| Apply notes manually or by auto-apply | Guild Master with matching local data |
+| Allow officers to manage Companion | Guild Master |
+| Disable integration | Guild Master |
+| Change saved settings | Guild Master, or allowed officers |
+| Prepare existing notes | Guild Master, or allowed officers, with matching local data |
+| Apply notes manually or by auto-apply | Guild Master, or allowed officers, with matching local data |
 
 Normal members cannot open Companion settings. Before setup, the setup entry appears only when suitable local data matches the guild. After setup, saved guild configuration can keep the Companion tab visible even without local files.
 
-If an officer performs the initial setup, Guild Sync allows the Guild Master to receive that initial configuration only when the GM has no existing configuration revision, then relay it. Later policy changes come from the Guild Master. For the simplest first setup, have the Guild Master complete this walkthrough directly.
+If an officer performs the initial setup, Guild Sync allows the Guild Master to receive that initial configuration only when the GM has no existing configuration revision, then relay it. Later policy changes come from the Guild Master, or from officers while **Officers can manage Companion** is on. For the simplest first setup, have the Guild Master complete this walkthrough directly.
+
+## Officer access
+
+Some guilds have an officer run Companion for the Guild Master. The Guild Master can tick **Officers can manage Companion** on the Companion page and save. Officers who can view officer notes can then change the saved settings, prepare existing notes and apply notes, including startup auto-apply on their own client. Only the Guild Master can turn this option off or disable Companion. The option is off by default.
 
 ## 1. Open setup and check the data
 
@@ -70,7 +76,7 @@ Saving enables/stores the configuration and destination lock. **It does not imme
 
 The **Existing managed-field notes** section uses the saved destination and field order to find matched characters whose existing destination text is non-empty and differs from the generated note. Save any setup changes before relying on these preparation counts.
 
-Choosing **Move existing notes** or **Clear existing notes** selects a preparation mode; the write happens when the Guild Master presses **Prepare Existing Notes**.
+Choosing **Move existing notes** or **Clear existing notes** selects a preparation mode; the write happens when the Guild Master (or an allowed officer) presses **Prepare Existing Notes**.
 
 | Choice | What Prepare Existing Notes does |
 | --- | --- |
@@ -87,7 +93,7 @@ You can instead preserve/edit notes yourself before applying. Skipping preparati
 
 ## 6. Apply and check the result
 
-When the saved format and handling of existing text are correct, press **Apply Companion Notes** as Guild Master.
+When the saved format and handling of existing text are correct, press **Apply Companion Notes** as Guild Master or as an allowed officer.
 
 Guild Paragon applies changed, matched notes in small batches. Read the applied/failed summary and Preview again. A successful repeat preview should show fewer or no remaining differences.
 

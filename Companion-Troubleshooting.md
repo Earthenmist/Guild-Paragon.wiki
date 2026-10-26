@@ -48,7 +48,7 @@ If data is for another guild, realm or client, change the desktop settings, save
 
 ## No setup button, or settings are read-only
 
-Before setup, you need officer access and matching data for **Set Up Companion** to appear under General. After setup, only the Guild Master can change configuration or apply notes. Officers may still view the page without local data.
+Before setup, you need officer access and matching data for **Set Up Companion** to appear under General. After setup, only the Guild Master can change configuration or apply notes, unless the Guild Master has turned on **Officers can manage Companion**. Officers may still view the page without local data.
 
 That saved-guild visibility is intentional. A visible Companion tab alone does not mean this computer has installed the desktop app.
 
